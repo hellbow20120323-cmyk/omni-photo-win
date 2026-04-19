@@ -12,19 +12,26 @@
 
 - **前端**: React + TypeScript + Tailwind CSS
 - **后端**: Rust (Tauri)
-- **平台**: Mac / Windows / Linux
+- **平台**: macOS / Windows / Linux
 
 ## 发版与跨平台构建
 
-Mac / Windows **可分开发版**，流程与版本号约定见 **[docs/RELEASE.md](./docs/RELEASE.md)**。GitHub Actions 提供手动触发的 **Build Windows**、**Build macOS (unsigned CI)** 工作流。
+Windows / macOS **可分开发版**，流程与版本号约定见 **[docs/RELEASE.md](./docs/RELEASE.md)**。GitHub Actions 提供手动触发的 **Build Windows**、**Build macOS (unsigned CI)** 工作流。
 
 ## 🚀 快速开始
 
 ### 启动开发模式
 
 ```bash
-cd /Users/cullen/omni-photo
-source $HOME/.cargo/env  # 如果 Rust 刚安装
+# 先进入项目根目录
+cd omni-photo
+
+# Windows（PowerShell）首次安装 Rust 后可执行
+# & "$env:USERPROFILE\.cargo\env.ps1"
+
+# macOS / Linux 首次安装 Rust 后可执行
+# source "$HOME/.cargo/env"
+
 npm run tauri:dev
 ```
 
@@ -41,7 +48,7 @@ npm run tauri:dev
 - ✅ **日期归档**: 根据文件创建时间按年月归档
 - ✅ **移动/复制模式**: 支持移动（清除原片）或复制（保留原片）
 - ✅ **实时进度**: 显示处理进度和统计信息
-- ✅ **跨平台**: Mac / Windows / Linux 统一体验
+- ✅ **跨平台**: macOS / Windows / Linux 统一体验
 
 ## 📁 项目结构
 

@@ -9,7 +9,7 @@
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 
 # Windows
-# 下载并运行 https://rustup.rs/
+# 下载并运行 https://rustup.rs/（建议用默认选项安装 MSVC 工具链）
 ```
 
 ### 2. 安装 Node.js 18+
@@ -29,8 +29,8 @@ xcode-select --install
 ```
 
 #### Windows
-- 安装 Microsoft C++ Build Tools
-- 安装 WebView2 (通常已预装)
+- 安装 Microsoft C++ Build Tools（含 MSVC 与 Windows SDK）
+- 安装 WebView2 Runtime（通常已预装）
 
 #### Linux
 ```bash
@@ -74,7 +74,11 @@ npm run tauri:dev
 ## 构建生产版本
 
 ```bash
+# macOS/Linux
 npm run tauri:build
+
+# Windows
+npm run tauri:build:windows
 ```
 
 构建产物位于 `src-tauri/target/release/`
@@ -141,8 +145,12 @@ cargo clean
 ### Node 模块问题
 
 ```bash
-# 删除并重新安装
+# macOS/Linux
 rm -rf node_modules package-lock.json
+npm install
+
+# Windows（PowerShell）
+Remove-Item -Recurse -Force node_modules, package-lock.json
 npm install
 ```
 

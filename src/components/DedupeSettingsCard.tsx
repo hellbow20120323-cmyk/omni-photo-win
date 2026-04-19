@@ -75,7 +75,7 @@ export default function DedupeSettingsCard({ checked, onChange }: DedupeSettings
             </label>
             <div className="mt-4 space-y-4 text-[11px] leading-relaxed">
               <BilingualStack
-                en="On: Automatically compares with files already in the library. If content is duplicate, files are placed in the _Duplicates folder—no redundant copies in the main archive."
+                en="On: Automatically compares with files already in the archive. If content is duplicate, files are placed in the _Duplicates folder—no redundant copies in the main archive."
                 zh="开启：自动对比库内已有文件。若内容重复，将复制到 _Duplicates 文件夹，不重复存储。"
                 primaryClassName="text-sea-800/88"
                 secondaryClassName="text-[11px] text-sea-800/72 mt-1 leading-relaxed"

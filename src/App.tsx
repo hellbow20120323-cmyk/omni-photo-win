@@ -190,7 +190,7 @@ function App() {
         message:
           mode === "zh"
             ? "请先选择收件箱与归档库文件夹。"
-            : "Choose both inbox and archive folders first.",
+            : "Choose both source and archive folders first.",
       });
       return;
     }
@@ -221,7 +221,7 @@ function App() {
           message:
             mode === "zh"
               ? `磁盘空间不足，无法安全复制。\n\n收件箱合计：${formatBytes(check.source_size)}\n归档盘可用：${formatBytes(check.available_on_target)}\n\n请释放空间或更换归档位置。`
-              : `Not enough free space to copy safely.\n\nInbox total: ${formatBytes(check.source_size)}\nFree on archive volume: ${formatBytes(check.available_on_target)}\n\nFree up space or choose another archive folder.`,
+              : `Not enough free space to copy safely.\n\nSource total: ${formatBytes(check.source_size)}\nFree on archive drive: ${formatBytes(check.available_on_target)}\n\nFree up space or choose another archive folder.`,
         });
         return;
       }
@@ -360,9 +360,9 @@ function App() {
               />
               <FlowArrow flowActive={Boolean(sourceDir && targetDir)} />
               <DirectorySelector
-                labelEn="Target Library"
+                labelEn="Archive Folder"
                 labelZh="目标路径"
-                placeholderEn="Choose destination library"
+                placeholderEn="Choose archive folder"
                 placeholderZh="选择目标归档库路径"
                 value={targetDir}
                 onChange={(path) => {

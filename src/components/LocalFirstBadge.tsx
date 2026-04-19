@@ -113,15 +113,15 @@ export default function LocalFirstBadge() {
                 <section className="rounded-xl border border-white/15 bg-white/15 px-3.5 py-3">
                   <h3 className="mb-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-sea-800/70">
                     <BilingualInline
-                      en="On this Mac"
+                      en="On this device"
                       zh="只在本机"
                       primaryClassName="text-sea-800/75"
                       secondaryClassName="text-[10px] font-normal normal-case tracking-normal text-sea-800/55"
                     />
                   </h3>
                   <BilingualStack
-                    en="Fingerprinting and deduping run entirely on your Mac. Your photos and paths are not uploaded to our servers."
-                    zh="去重用的指纹计算、读写目录等都在您的 Mac 上完成，照片与路径不会上传到我们的服务器。"
+                    en="Fingerprinting and deduping run entirely on your device. Your photos and paths are not uploaded to our servers."
+                    zh="去重用的指纹计算、读写目录等都在您的设备本地完成，照片与路径不会上传到我们的服务器。"
                     primaryClassName="text-[13px] text-sea-900/92"
                     secondaryClassName="text-xs text-sea-800/72 mt-1.5 leading-relaxed"
                   />

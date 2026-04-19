@@ -1,7 +1,7 @@
 {
   "build": {
     "beforeDevCommand": "npm run dev",
-    "beforeBuildCommand": "npm run build && rm -rf src-tauri/dist && cp -r dist src-tauri/dist",
+    "beforeBuildCommand": "npm run build && node scripts/tauri-prebuild.mjs",
     "devPath": "http://localhost:1420",
     "distDir": "dist",
     "withGlobalTauri": false
